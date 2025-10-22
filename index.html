@@ -4,36 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Herdeiros do Futuro - Início</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.min.css">
 </head>
-
 <body>
-<header>
-  <h1>Herdeiros do Futuro</h1>
-  <nav>
-    <div class="menu-toggle" id="menu-toggle">☰</div>
-    <ul class="menu">
-      <li><a href="index.html">Início</a></li>
-      <li class="submenu">
-        <a href="projetos.html">Projetos ▼</a>
-        <ul class="submenu-content">
-          <li><a href="#">Projetos Ativos</a></li>
-          <li><a href="#">Projetos Concluídos</a></li>
-        </ul>
-      </li>
-      <li><a href="cadastro.html">Cadastro</a></li>
-    </ul>
-  </nav>
-</header>
-
+  <header>
+    <h1>Herdeiros do Futuro</h1>
+    <nav>
+      <div id="menu-toggle">☰</div>
+      <ul class="menu">
+        <li><a href="index.html" data-link>Início</a></li>
+        <li class="submenu">
+          <a href="projetos.html" data-link>Projetos ▼</a>
+          <ul class="submenu-content">
+            <li><a href="#" data-link>Projetos Ativos</a></li>
+            <li><a href="#" data-link>Projetos Concluídos</a></li>
+          </ul>
+        </li>
+        <li><a href="cadastro.html" data-link>Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
 
   <main>
-    <section>
+    <section class="container">
       <h2>Quem Somos</h2>
       <p>A ONG Herdeiros do Futuro atua desde 2015 com o objetivo de transformar a vida de crianças e adolescentes em situação de vulnerabilidade, por meio de educação, cultura e tecnologia.</p>
     </section>
 
-    <section>
+    <section class="container">
       <h2>Missão, Visão e Valores</h2>
       <ul>
         <li><strong>Missão:</strong> Promover oportunidades de aprendizado e inclusão social.</li>
@@ -42,22 +40,16 @@
       </ul>
     </section>
 
-    <section>
+    <section class="container">
       <h2>Nossos Projetos em Ação</h2>
       <img src="imagens/ong1.jpg" alt="Crianças participando de um projeto da ONG" width="100%">
-    </section>
-
-    <section>
-      <h2>Entre em Contato</h2>
-      <p>Email: contato@herdeirosdofuturo.org.br</p>
-      <p>Telefone: (11) 99999-0000</p>
-      <p>Endereço: Rua Esperança, 123 - São Paulo/SP</p>
     </section>
   </main>
 
   <footer>
     <p>© 2025 Herdeiros do Futuro - Todos os direitos reservados.</p>
   </footer>
-<script src="js/script.js"></script>
+
+  <script src="js/script.min.js"></script>
 </body>
 </html>

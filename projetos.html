@@ -3,137 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Herdeiros do Futuro - Projetos</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Projetos Herdeiros do Futuro</title>
+  <link rel="stylesheet" href="css/style.min.css">
 </head>
-
 <body>
   <header>
     <h1>Projetos Herdeiros do Futuro</h1>
     <nav>
-      <a href="index.html">Início</a> |
-      <a href="projetos.html">Projetos</a> |
-      <a href="cadastro.html">Cadastro</a>
+      <div id="menu-toggle">☰</div>
+      <ul class="menu">
+        <li><a href="index.html" data-link>Início</a></li>
+        <li class="submenu">
+          <a href="projetos.html" data-link>Projetos ▼</a>
+          <ul class="submenu-content">
+            <li><a href="#" data-link>Projetos Ativos</a></li>
+            <li><a href="#" data-link>Projetos Concluídos</a></li>
+          </ul>
+        </li>
+        <li><a href="cadastro.html" data-link>Cadastro</a></li>
+      </ul>
     </nav>
   </header>
 
- <main>
-  <section>
-    <h2>Nossos Projetos</h2>
-    <p>Conheça alguns projetos da ONG. Você pode ver detalhes ou apoiar como voluntário/doando.</p>
-  </section>
+  <main>
+    <section class="container">
+      <h2>Nossos Projetos</h2>
+      <p>Conheça alguns projetos da ONG. Você pode ver detalhes ou apoiar como voluntário/doando.</p>
+    </section>
 
-  <!-- GRID 12 COLUNAS DE CARDS -->
-  <section class="grid-12">
+    <section class="container">
+      <h3>Conectando Futuros</h3>
+      <img src="imagens/projeto1.jpg" alt="Projeto de informática" width="100%">
+      <p>Aulas de informática e iniciação à programação para adolescentes.</p>
+    </section>
 
-    <!-- CARD 1 -->
-    <article class="card">
-      <img src="imagens/projeto1.jpg" alt="Jovens aprendendo informática">
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="badge badge-tech">Tecnologia</span>
-          <span class="badge badge-ativo">Ativo</span>
-        </div>
-        <h3>Conectando Futuros</h3>
-        <p>Aulas de informática e iniciação à programação para adolescentes.</p>
-        <div class="card-actions">
-          <a href="#" class="btn btn-secundario">Ver detalhes</a>
-          <a href="cadastro.html" class="btn btn-primario">Quero ajudar</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- CARD 2 -->
-    <article class="card">
-      <img src="imagens/projeto2.jpg" alt="Crianças em oficina de arte">
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="badge badge-arte">Arte</span>
-          <span class="badge badge-ativo">Ativo</span>
-        </div>
-        <h3>Arte que Transforma</h3>
-        <p>Oficinas de música, teatro e pintura para desenvolvimento criativo.</p>
-        <div class="card-actions">
-          <a href="#" class="btn btn-secundario">Ver detalhes</a>
-          <a href="cadastro.html" class="btn btn-primario">Quero ajudar</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- CARD 3 -->
-    <article class="card">
-      <img src="imagens/ong1.jpg" alt="Ação comunitária com entrega de materiais">
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="badge badge-comunidade">Comunidade</span>
-          <span class="badge badge-meta">Meta: R$ 20k</span>
-        </div>
-        <h3>Mochila do Futuro</h3>
-        <p>Kit escolar e acompanhamento de estudos para crianças.</p>
-        <div class="card-actions">
-          <a href="#" class="btn btn-secundario">Ver detalhes</a>
-          <a href="cadastro.html" class="btn btn-primario">Quero ajudar</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- CARD 4 -->
-    <article class="card">
-      <img src="imagens/voluntario.jpg" alt="Voluntários servindo refeições">
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="badge badge-alimentacao">Alimentação</span>
-          <span class="badge badge-concluido">Concluído</span>
-        </div>
-        <h3>Refeição Solidária</h3>
-        <p>Entrega de refeições e orientação nutricional em comunidades.</p>
-        <div class="card-actions">
-          <a href="#" class="btn btn-secundario">Ver relatório</a>
-          <a href="cadastro.html" class="btn btn-primario" aria-disabled="true">Encerrado</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- CARD 5 (extra) -->
-    <article class="card">
-      <img src="imagens/projeto2.jpg" alt="Crianças em roda de leitura">
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="badge badge-educacao">Educação</span>
-          <span class="badge badge-ativo">Ativo</span>
-        </div>
-        <h3>Leitura em Rede</h3>
-        <p>Clubes de leitura e reforço de alfabetização.</p>
-        <div class="card-actions">
-          <a href="#" class="btn btn-secundario">Ver detalhes</a>
-          <a href="cadastro.html" class="btn btn-primario">Quero ajudar</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- CARD 6 (extra) -->
-    <article class="card">
-      <img src="imagens/projeto1.jpg" alt="Oficina de robótica educativa">
-      <div class="card-body">
-        <div class="card-tags">
-          <span class="badge badge-tech">Tecnologia</span>
-          <span class="badge badge-meta">Meta: 30 kits</span>
-        </div>
-        <h3>Robótica Social</h3>
-        <p>Introdução à robótica com sucata e kits de baixo custo.</p>
-        <div class="card-actions">
-          <a href="#" class="btn btn-secundario">Ver detalhes</a>
-          <a href="cadastro.html" class="btn btn-primario">Quero ajudar</a>
-        </div>
-      </div>
-    </article>
-
-  </section>
-</main>
+    <section class="container">
+      <h3>Arte que Transforma</h3>
+      <img src="imagens/projeto2.jpg" alt="Oficina de arte" width="100%">
+      <p>Oficinas de música, teatro e pintura para desenvolvimento criativo.</p>
+    </section>
+  </main>
 
   <footer>
     <p>© 2025 Herdeiros do Futuro - Todos os direitos reservados.</p>
   </footer>
-  <script src="js/script.js"></script>
+
+  <script src="js/script.min.js"></script>
 </body>
 </html>
